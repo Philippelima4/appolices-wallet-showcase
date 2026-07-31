@@ -194,6 +194,16 @@ The operator holds ASF registration **nº 322575544** as a licensed Portuguese i
 
 ---
 
+## 📈 Go-to-Market: AI Content Automation
+
+Beyond the product itself, user acquisition runs on an AI-assisted content pipeline I designed and built — a weekly editorial calendar in, persona-targeted copy and brand-consistent artwork out, with a **mandatory human review gate** before anything is published, because a licensed insurance mediator is legally accountable for every public statement.
+
+It's documented as a product case study covering the personas, the architecture, and the trade-offs behind it — why autonomous publishing was rejected, why AI video generation was excluded on unit economics, and why the pipeline moved from daily to weekly batches.
+
+**→ [Read the case study: AI Content Marketing Automation](./CONTENT-AUTOMATION.md)**
+
+---
+
 ## 🎓 Academic Context
 
 This project is also the subject of a final degree project (*Trabalho Final de Licenciatura*) at **ISCAP — Instituto Superior de Contabilidade e Administração do Porto**, covering insurtech, PWA adoption, GDPR compliance and insurance regulation (IDD / DL 144/2006).
