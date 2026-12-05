@@ -6,7 +6,7 @@
 
 - **Appolices Wallet**: idea to first working version in **2 weeks**; release every Friday since; **60 users**; featured in **ECO**.
 - **Built solo with AI**: Claude Code (app), Gemini / Antigravity (website), OpenAI API, Make.com, GitHub Actions, Playwright.
-- **Nine automations in production** (listed below), plus one idea I deliberately killed.
+- **Nine automations in production** (listed below), plus one separate side project I deliberately killed after running the numbers.
 - **Quote robots**: 7 robots, 6 insurance lines; a quote in **~2 min** instead of **15–20 min** by hand.
 
 Full product docs: [README](./README.md) · [Architecture](./ARCHITECTURE.md) · Live app: [wallet.appolices.pt](https://wallet.appolices.pt)
@@ -146,13 +146,20 @@ For lines where the insurer's site doesn't allow automation (health, pets) and f
 
 ---
 
-## Killed: bill-aggregation app
+## Killed: bill-aggregation app (separate side project)
 
-**Idea.** Collect every bill that arrives by email (water, power, gas, subscriptions) into one view.
+*A separate project, not part of Appolices Wallet. Stopped at the validation stage.*
 
-**Why I stopped.** Reading Gmail requires Google's restricted-scope verification, including a paid security assessment costing thousands of euros. The product only made sense if it was free, so the numbers didn't work. I stopped before building further.
+**Idea.** A free app that collects every bill arriving by email (water, power, gas, fuel, telecoms, subscriptions) so people can see how much they really pay each month. The plan was to reuse the Appolices Wallet architecture: email ingestion, OCR and the review queue.
 
-**Lesson.** Check the platform cost of the riskiest dependency before building the product around it.
+**Why I stopped.** I ran the numbers before building.
+- **Costs:** Google's security verification to read Gmail, OCR on every bill, hosting, domains and App Store / Google Play licences.
+- **Revenue:** advertising from energy, fuel and telecom companies.
+- Projected ad revenue did not cover the running costs, so the product could not pay for itself.
+
+**Why Appolices Wallet can read Gmail and this app couldn't.** Appolices Wallet is going through Google's security verification, an investment it can justify because it earns brokerage commissions on insurance. A free bill aggregator living on ads had no revenue that could carry the same costs.
+
+**Lesson.** Same architecture, different business model. Check the unit economics of the costliest dependency before building, not after.
 
 ---
 
