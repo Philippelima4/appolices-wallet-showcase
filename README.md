@@ -92,12 +92,14 @@ The guided questionnaire is now a working sales flow:
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="./screenshots/1.png" width="180"/>
-  <img src="./screenshots/2.png" width="180"/>
-  <img src="./screenshots/3.png" width="180"/>
-  <img src="./screenshots/4.png" width="180"/>
-  <img src="./screenshots/5.png" width="180"/>
+  <img src="./screenshots/1.png" width="180" alt="Wallet: the client's policies, with renewals flagged"/>
+  <img src="./screenshots/2.png" width="180" alt="Policy detail with the assistant button"/>
+  <img src="./screenshots/3.png" width="180" alt="AI Policy Assistant answering from the client's own policy"/>
+  <img src="./screenshots/4.png" width="180" alt="Quote simulators by insurance line and the 360° profile"/>
+  <img src="./screenshots/5.png" width="180" alt="360° plan: one aggregated proposal"/>
 </div>
+
+<p align="center"><sub>Wallet · Policy · AI assistant · Quotes · 360° proposal. Demo account with fictitious data.</sub></p>
 
 ---
 
