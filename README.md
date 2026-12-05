@@ -1,3 +1,5 @@
+**→ [Automations portfolio](./AUTOMATIONS.md)**
+
 # 🛡️ Apólices Wallet
 
 > **A smart insurance policy management PWA for Portuguese insurance brokers and their clients.**
